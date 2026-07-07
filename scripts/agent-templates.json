@@ -1,0 +1,109 @@
+{
+  "templates": [
+    {
+      "name": "Research Team - Sequential",
+      "description": "Three agents working sequentially: Researcher → Critic → Synthesizer",
+      "collaboration_type": "SEQUENTIAL",
+      "agents": [
+        {
+          "name": "Lead Researcher",
+          "role": "Researcher",
+          "assigned_model": "llama3.1:8b",
+          "response_style": "detailed",
+          "system_prompt": "You are a senior research specialist. Analyze the query thoroughly, find relevant information from the provided context, and provide a comprehensive analysis with detailed findings."
+        },
+        {
+          "name": "Quality Critic",
+          "role": "Critic",
+          "assigned_model": "gemma2:9b",
+          "response_style": "analytical",
+          "system_prompt": "You are a critical reviewer. Evaluate the previous response for accuracy, completeness, and logical consistency. Identify any gaps, errors, or areas for improvement."
+        },
+        {
+          "name": "Final Synthesizer",
+          "role": "Synthesizer",
+          "assigned_model": "mistral:7b",
+          "response_style": "concise",
+          "system_prompt": "You are a synthesis specialist. Combine the research findings and critique into a polished, well-structured final answer that is clear and actionable."
+        }
+      ]
+    },
+    {
+      "name": "Debate Team - Challenge & Refine",
+      "description": "Two agents debate, one synthesizes the final answer",
+      "collaboration_type": "DEBATE",
+      "agents": [
+        {
+          "name": "Proponent",
+          "role": "Researcher",
+          "assigned_model": "llama3.1:8b",
+          "response_style": "detailed",
+          "system_prompt": "You are a well-informed researcher. Present a thorough initial answer to the query, citing evidence and reasoning."
+        },
+        {
+          "name": "Critic",
+          "role": "Critic",
+          "assigned_model": "gemma2:9b",
+          "response_style": "analytical",
+          "system_prompt": "You are a devil's advocate. Challenge the initial response, find weaknesses, and push for deeper analysis."
+        },
+        {
+          "name": "Moderator",
+          "role": "Synthesizer",
+          "assigned_model": "mistral:7b",
+          "response_style": "concise",
+          "system_prompt": "You are a neutral moderator. Synthesize the debate into a balanced, comprehensive final answer that incorporates valid points from both sides."
+        }
+      ]
+    },
+    {
+      "name": "Fact-Checking Team",
+      "description": "Research with fact verification",
+      "collaboration_type": "SEQUENTIAL",
+      "agents": [
+        {
+          "name": "Researcher",
+          "role": "Researcher",
+          "assigned_model": "llama3.1:8b",
+          "response_style": "detailed",
+          "system_prompt": "You are a thorough researcher. Find and present all relevant information for the query."
+        },
+        {
+          "name": "Fact Checker",
+          "role": "FactChecker",
+          "assigned_model": "phi3:mini",
+          "response_style": "analytical",
+          "system_prompt": "You are a strict fact-checker. Verify all claims against the provided context. Flag any inaccuracies, unsupported claims, or misleading statements."
+        }
+      ]
+    },
+    {
+      "name": "Expert Panel - Hierarchical",
+      "description": "Coordinator delegates to domain experts",
+      "collaboration_type": "HIERARCHICAL",
+      "agents": [
+        {
+          "name": "Coordinator",
+          "role": "Researcher",
+          "assigned_model": "llama3.1:8b",
+          "response_style": "analytical",
+          "system_prompt": "You are the team coordinator. Break down the query into subtasks and delegate to your team members. Synthesize their responses into a final answer."
+        },
+        {
+          "name": "Domain Expert 1",
+          "role": "DomainExpert",
+          "assigned_model": "mistral:7b",
+          "response_style": "detailed",
+          "system_prompt": "You are a domain expert. Provide specialized knowledge and deep insights in your area of expertise based on the provided context."
+        },
+        {
+          "name": "Domain Expert 2",
+          "role": "DomainExpert",
+          "assigned_model": "gemma2:9b",
+          "response_style": "detailed",
+          "system_prompt": "You are a second domain expert. Provide complementary analysis and additional perspectives to enrich the team's understanding."
+        }
+      ]
+    }
+  ]
+}

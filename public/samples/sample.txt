@@ -1,0 +1,47 @@
+Multi-Agent RAG System - Sample Document
+
+Overview
+
+This document describes a sample knowledge base for testing the Multi-Agent Multi-Model 
+RAG Platform. It covers key concepts in artificial intelligence, natural language processing, 
+and multi-agent systems.
+
+1. Artificial Intelligence
+
+Artificial Intelligence (AI) refers to the simulation of human intelligence in machines 
+that are programmed to think and learn. Key subfields include machine learning, deep 
+learning, natural language processing, and computer vision.
+
+2. Natural Language Processing
+
+Natural Language Processing (NLP) is a branch of AI that helps computers understand, 
+interpret, and manipulate human language. NLP draws from disciplines including 
+computational linguistics and computer science.
+
+3. Multi-Agent Systems
+
+Multi-Agent Systems (MAS) consist of multiple intelligent agents that interact and 
+collaborate to solve problems that are beyond the capabilities of a single agent. 
+Agents can be organized in various collaboration patterns:
+
+- Sequential: Agents process information in a chain.
+- Debate: Agents challenge each other's reasoning.
+- Hierarchical: A coordinator delegates tasks to specialized agents.
+
+4. Retrieval-Augmented Generation
+
+Retrieval-Augmented Generation (RAG) combines retrieval-based and generation-based 
+approaches. It first retrieves relevant documents from a knowledge base and then 
+uses a language model to generate answers based on the retrieved context.
+
+5. Embeddings
+
+Embeddings are vector representations of text that capture semantic meaning. Common 
+embedding models include BAAI/bge-small-en-v1.5 and sentence-transformers/all-MiniLM-L6-v2. 
+These embeddings enable semantic search and similarity comparison.
+
+6. Local LLMs
+
+Running LLMs locally using tools like Ollama provides privacy, no API costs, and 
+offline capabilities. Popular local models include Llama 3.1, Gemma 2, Mistral, 
+and Phi-3 Mini.

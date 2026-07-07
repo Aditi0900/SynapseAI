@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#f8fafc"/>
+  <rect x="0" y="0" width="800" height="40" fill="#1e293b"/>
+  <text x="20" y="26" fill="white" font-family="sans-serif" font-size="13">Multi-Agent RAG Platform</text>
+  <rect x="0" y="40" width="200" height="460" fill="#e2e8f0"/>
+  <rect x="10" y="50" width="180" height="28" rx="4" fill="#cbd5e1"/>
+  <text x="20" y="68" fill="#475569" font-family="sans-serif" font-size="10">Select Team ▼</text>
+  <rect x="10" y="85" width="85" height="22" rx="4" fill="#3b82f6"/>
+  <text x="15" y="100" fill="white" font-family="sans-serif" font-size="10">Sessions</text>
+  <rect x="100" y="85" width="85" height="22" rx="4" fill="#e2e8f0"/>
+  <text x="105" y="100" fill="#475569" font-family="sans-serif" font-size="10">Documents</text>
+  <rect x="10" y="115" width="180" height="24" rx="4" fill="#3b82f6"/>
+  <text x="15" y="131" fill="white" font-family="sans-serif" font-size="10">► My Research Chat</text>
+  <rect x="10" y="145" width="180" height="24" rx="4" fill="transparent"/>
+  <text x="15" y="161" fill="#475569" font-family="sans-serif" font-size="10">  Document Analysis</text>
+  <rect x="10" y="175" width="180" height="24" rx="4" fill="transparent"/>
+  <text x="15" y="191" fill="#475569" font-family="sans-serif" font-size="10">  Q&A Session</text>
+  <rect x="200" y="40" width="400" height="420" fill="white"/>
+  <rect x="220" y="60" width="30" height="30" rx="15" fill="#3b82f6"/>
+  <text x="228" y="80" fill="white" font-family="sans-serif" font-size="12">U</text>
+  <rect x="260" y="60" width="300" height="50" rx="8" fill="#e2e8f0"/>
+  <text x="270" y="82" fill="#334155" font-family="sans-serif" font-size="11">What are the key features of this platform?</text>
+  <rect x="230" y="130" width="30" height="30" rx="15" fill="#94a3b8"/>
+  <text x="238" y="150" fill="white" font-family="sans-serif" font-size="12">B</text>
+  <rect x="270" y="130" width="300" height="80" rx="8" fill="#f1f5f9"/>
+  <text x="280" y="152" fill="#334155" font-family="sans-serif" font-size="11">The platform supports multi-agent collaboration</text>
+  <text x="280" y="168" fill="#334155" font-family="sans-serif" font-size="11">using local LLMs via Ollama. Key features include:</text>
+  <text x="280" y="184" fill="#334155" font-family="sans-serif" font-size="11">RAG pipeline, LangGraph workflows, and analytics.</text>
+  <rect x="230" y="230" width="30" height="30" rx="15" fill="#3b82f6"/>
+  <text x="238" y="250" fill="white" font-family="sans-serif" font-size="12">U</text>
+  <rect x="270" y="230" width="300" height="30" rx="8" fill="#e2e8f0"/>
+  <text x="280" y="250" fill="#334155" font-family="sans-serif" font-size="11">How are agents orchestrated?</text>
+  <rect x="600" y="40" width="200" height="460" fill="#f1f5f9"/>
+  <rect x="610" y="48" width="180" height="20" rx="4" fill="#1e293b"/>
+  <text x="620" y="62" fill="white" font-family="sans-serif" font-size="10">Live Agent Trace</text>
+  <rect x="610" y="76" width="180" height="70" rx="6" fill="white"/>
+  <circle cx="625" cy="95" r="5" fill="#22c55e"/>
+  <text x="636" y="99" fill="#334155" font-family="sans-serif" font-size="10">Researcher</text>
+  <text x="636" y="112" fill="#64748b" font-family="sans-serif" font-size="9">llama3.1:8b</text>
+  <text x="636" y="125" fill="#64748b" font-family="sans-serif" font-size="9">Time: 2.4s</text>
+  <rect x="610" y="154" width="180" height="70" rx="6" fill="white"/>
+  <circle cx="625" cy="173" r="5" fill="#22c55e"/>
+  <text x="636" y="177" fill="#334155" font-family="sans-serif" font-size="10">Critic</text>
+  <text x="636" y="190" fill="#64748b" font-family="sans-serif" font-size="9">gemma2:9b</text>
+  <text x="636" y="203" fill="#64748b" font-family="sans-serif" font-size="9">Time: 3.1s</text>
+  <rect x="610" y="232" width="180" height="70" rx="6" fill="white"/>
+  <circle cx="625" cy="251" r="5" fill="#22c55e"/>
+  <text x="636" y="255" fill="#334155" font-family="sans-serif" font-size="10">Synthesizer</text>
+  <text x="636" y="268" fill="#64748b" font-family="sans-serif" font-size="9">mistral:7b</text>
+  <text x="636" y="281" fill="#64748b" font-family="sans-serif" font-size="9">Time: 1.8s</text>
+  <rect x="200" y="460" width="400" height="40" fill="white"/>
+  <rect x="210" y="466" width="370" height="28" rx="4" fill="#e2e8f0"/>
+  <text x="220" y="485" fill="#64748b" font-family="sans-serif" font-size="11">Ask your agents a question…</text>
+  <rect x="590" y="466" width="28" height="28" rx="4" fill="#3b82f6"/>
+  <text x="600" y="485" fill="white" font-family="sans-serif" font-size="10">→</text>
+</svg>

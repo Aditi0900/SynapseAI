@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#f8fafc"/>
+  <rect x="0" y="0" width="800" height="40" fill="#1e293b"/>
+  <text x="20" y="26" fill="white" font-family="sans-serif" font-size="13">Multi-Agent RAG Platform</text>
+  <text x="40" y="76" font-family="sans-serif" font-size="24" font-weight="bold" fill="#1e293b">Analytics</text>
+  <rect x="40" y="100" width="170" height="80" rx="8" fill="white"/>
+  <text x="60" y="130" font-family="sans-serif" font-size="24" font-weight="bold" fill="#1e293b">128</text>
+  <text x="60" y="150" font-family="sans-serif" font-size="10" fill="#64748b">Total Queries</text>
+  <rect x="226" y="100" width="170" height="80" rx="8" fill="white"/>
+  <text x="246" y="130" font-family="sans-serif" font-size="24" font-weight="bold" fill="#1e293b">2.4s</text>
+  <text x="246" y="150" font-family="sans-serif" font-size="10" fill="#64748b">Avg Response Time</text>
+  <rect x="412" y="100" width="170" height="80" rx="8" fill="white"/>
+  <text x="432" y="130" font-family="sans-serif" font-size="24" font-weight="bold" fill="#1e293b">5</text>
+  <text x="432" y="150" font-family="sans-serif" font-size="10" fill="#64748b">Models Used</text>
+  <rect x="598" y="100" width="170" height="80" rx="8" fill="white"/>
+  <text x="618" y="130" font-family="sans-serif" font-size="24" font-weight="bold" fill="#1e293b">8.2</text>
+  <text x="618" y="150" font-family="sans-serif" font-size="10" fill="#64748b">Avg Quality</text>
+  <rect x="40" y="200" width="350" height="140" rx="8" fill="white"/>
+  <text x="60" y="222" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1e293b">Queries Per Day</text>
+  <rect x="70" y="300" width="30" height="20" rx="2" fill="#3b82f6" opacity="0.7"/>
+  <rect x="110" y="280" width="30" height="40" rx="2" fill="#3b82f6" opacity="0.7"/>
+  <rect x="150" y="260" width="30" height="60" rx="2" fill="#3b82f6" opacity="0.7"/>
+  <rect x="190" y="240" width="30" height="80" rx="2" fill="#3b82f6" opacity="0.7"/>
+  <rect x="230" y="270" width="30" height="50" rx="2" fill="#3b82f6" opacity="0.7"/>
+  <rect x="270" y="250" width="30" height="70" rx="2" fill="#3b82f6" opacity="0.7"/>
+  <rect x="310" y="290" width="30" height="30" rx="2" fill="#3b82f6" opacity="0.7"/>
+  <text x="80" y="330" font-family="sans-serif" font-size="8" fill="#64748b">Mon</text>
+  <text x="120" y="330" font-family="sans-serif" font-size="8" fill="#64748b">Tue</text>
+  <text x="158" y="330" font-family="sans-serif" font-size="8" fill="#64748b">Wed</text>
+  <text x="198" y="330" font-family="sans-serif" font-size="8" fill="#64748b">Thu</text>
+  <text x="238" y="330" font-family="sans-serif" font-size="8" fill="#64748b">Fri</text>
+  <text x="278" y="330" font-family="sans-serif" font-size="8" fill="#64748b">Sat</text>
+  <text x="318" y="330" font-family="sans-serif" font-size="8" fill="#64748b">Sun</text>
+  <rect x="410" y="200" width="170" height="140" rx="8" fill="white"/>
+  <text x="430" y="222" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1e293b">Model Usage</text>
+  <circle cx="470" cy="260" r="10" fill="#3b82f6"/>
+  <circle cx="510" cy="260" r="8" fill="#10b981"/>
+  <circle cx="540" cy="260" r="6" fill="#f59e0b"/>
+  <circle cx="560" cy="260" r="4" fill="#8b5cf6"/>
+  <text x="420" y="295" font-family="sans-serif" font-size="9" fill="#64748b">llama3.1:8b (40%)</text>
+  <text x="420" y="310" font-family="sans-serif" font-size="9" fill="#64748b">gemma2:9b (25%)</text>
+  <text x="420" y="325" font-family="sans-serif" font-size="9" fill="#64748b">mistral:7b (20%)</text>
+  <text x="420" y="340" font-family="sans-serif" font-size="9" fill="#64748b">phi3:mini (15%)</text>
+  <rect x="600" y="200" width="170" height="140" rx="8" fill="white"/>
+  <text x="620" y="222" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1e293b">Quality Scores</text>
+  <polygon points="685,310 655,260 685,240 715,260" fill="#3b82f6" opacity="0.2" stroke="#3b82f6" stroke-width="1"/>
+  <text x="620" y="280" font-family="sans-serif" font-size="9" fill="#64748b">Overall: 8.2</text>
+  <text x="620" y="295" font-family="sans-serif" font-size="9" fill="#64748b">Citation: 7.5</text>
+  <text x="620" y="310" font-family="sans-serif" font-size="9" fill="#64748b">Insight: 8.0</text>
+  <text x="620" y="325" font-family="sans-serif" font-size="9" fill="#64748b">Reasoning: 8.5</text>
+</svg>

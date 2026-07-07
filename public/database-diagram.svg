@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="650" viewBox="0 0 900 650">
+  <style>
+    .table { fill: #f8fafc; stroke: #94a3b8; stroke-width: 1.5; rx: 6; }
+    .header { fill: #1e293b; stroke: #1e293b; }
+    .header-text { fill: white; font-family: monospace; font-size: 11px; font-weight: bold; }
+    .row { font-family: monospace; font-size: 9px; fill: #334155; }
+    .row-alt { fill: #f1f5f9; }
+    .pk { fill: #eab308; font-family: monospace; font-size: 9px; }
+    .fk { fill: #3b82f6; font-family: monospace; font-size: 9px; }
+    .arrow { stroke: #94a3b8; stroke-width: 1.5; fill: none; marker-end: url(#arrowhead); stroke-dasharray: 4,3; }
+  </style>
+  <defs>
+    <marker id="arrowhead" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#94a3b8"/>
+    </marker>
+    <marker id="arrowstart" markerWidth="8" markerHeight="6" refX="0" refY="3" orient="auto">
+      <polygon points="8 0, 0 3, 8 6" fill="#94a3b8"/>
+    </marker>
+  </defs>
+
+  <text x="450" y="25" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1e293b">Database Schema Diagram</text>
+
+  <!-- profiles -->
+  <g transform="translate(20, 40)">
+    <rect class="table" width="180" height="105"/>
+    <rect class="header" width="180" height="20"/>
+    <text class="header-text" x="90" y="14" text-anchor="middle">profiles</text>
+    <text class="pk" x="4" y="35">PK id</text>
+    <text class="fk" x="4" y="50">FK user_id</text>
+    <text class="row" x="4" y="65">name</text>
+    <text class="row" x="4" y="80">avatar_url</text>
+    <text class="row" x="4" y="95">created_at / updated_at</text>
+  </g>
+
+  <!-- teams -->
+  <g transform="translate(240, 40)">
+    <rect class="table" width="190" height="105"/>
+    <rect class="header" width="190" height="20"/>
+    <text class="header-text" x="95" y="14" text-anchor="middle">teams</text>
+    <text class="pk" x="4" y="35">PK id</text>
+    <text class="fk" x="4" y="50">FK user_id</text>
+    <text class="row" x="4" y="65">name</text>
+    <text class="row" x="4" y="80">research_domain</text>
+    <text class="row" x="4" y="95">collaboration_type</text>
+  </g>
+
+  <!-- agents -->
+  <g transform="translate(470, 40)">
+    <rect class="table" width="190" height="120"/>
+    <rect class="header" width="190" height="20"/>
+    <text class="header-text" x="95" y="14" text-anchor="middle">agents</text>
+    <text class="pk" x="4" y="35">PK id</text>
+    <text class="fk" x="4" y="50">FK team_id</text>
+    <text class="row" x="4" y="65">name</text>
+    <text class="row" x="4" y="80">role</text>
+    <text class="row" x="4" y="95">system_prompt</text>
+    <text class="row" x="4" y="110">assigned_model</text>
+  </g>
+
+  <!-- knowledge_bases -->
+  <g transform="translate(700, 40)">
+    <rect class="table" width="180" height="105"/>
+    <rect class="header" width="180" height="20"/>
+    <text class="header-text" x="90" y="14" text-anchor="middle">knowledge_bases</text>
+    <text class="pk" x="4" y="35">PK id</text>
+    <text class="fk" x="4" y="50">FK user_id</text>
+    <text class="row" x="4" y="65">FK team_id</text>
+    <text class="row" x="4" y="80">name</text>
+    <text class="row" x="4" y="95">description</text>
+  </g>
+
+  <!-- documents -->
+  <g transform="translate(20, 200)">
+    <rect class="table" width="180" height="120"/>
+    <rect class="header" width="180" height="20"/>
+    <text class="header-text" x="90" y="14" text-anchor="middle">documents</text>
+    <text class="pk" x="4" y="35">PK id</text>
+    <text class="fk" x="4" y="50">FK knowledge_base_id</text>
+    <text class="fk" x="4" y="65">FK user_id</text>
+    <text class="row" x="4" y="80">file_name</text>
+    <text class="row" x="4" y="95">file_type / file_size</text>
+    <text class="row" x="4" y="110">status</text>
+  </g>
+
+  <!-- document_chunks -->
+  <g transform="translate(240, 200)">
+    <rect class="table" width="190" height="120"/>
+    <rect class="header" width="190" height="20"/>
+    <text class="header-text" x="95" y="14" text-anchor="middle">document_chunks</text>
+    <text class="pk" x="4" y="35">PK id</text>
+    <text class="fk" x="4" y="50">FK document_id</text>
+    <text class="row" x="4" y="65">chunk_text</text>
+    <text class="row" x="4" y="80">embedding_bge (vector)</text>
+    <text class="row" x="4" y="95">embedding_minilm (vector)</text>
+    <text class="row" x="4" y="110">metadata (JSONB)</text>
+  </g>
+
+  <!-- chat_sessions -->
+  <g transform="translate(470, 200)">
+    <rect class="table" width="190" height="105"/>
+    <rect class="header" width="190" height="20"/>
+    <text class="header-text" x="95" y="14" text-anchor="middle">chat_sessions</text>
+    <text class="pk" x="4" y="35">PK id</text>
+    <text class="fk" x="4" y="50">FK team_id</text>
+    <text class="fk" x="4" y="65">FK user_id</text>
+    <text class="row" x="4" y="80">title</text>
+    <text class="row" x="4" y="95">created_at / updated_at</text>
+  </g>
+
+  <!-- messages -->
+  <g transform="translate(700, 200)">
+    <rect class="table" width="180" height="105"/>
+    <rect class="header" width="180" height="20"/>
+    <text class="header-text" x="90" y="14" text-anchor="middle">messages</text>
+    <text class="pk" x="4" y="35">PK id</text>
+    <text class="fk" x="4" y="50">FK session_id</text>
+    <text class="row" x="4" y="65">role</text>
+    <text class="row" x="4" y="80">content</text>
+    <text class="row" x="4" y="95">citations (JSONB)</text>
+  </g>
+
+  <!-- agent_traces -->
+  <g transform="translate(20, 370)">
+    <rect class="table" width="180" height="120"/>
+    <rect class="header" width="180" height="20"/>
+    <text class="header-text" x="90" y="14" text-anchor="middle">agent_traces</text>
+    <text class="pk" x="4" y="35">PK id</text>
+    <text class="fk" x="4" y="50">FK session_id</text>
+    <text class="row" x="4" y="65">FK agent_id</text>
+    <text class="row" x="4" y="80">model_used</text>
+    <text class="row" x="4" y="95">reasoning_summary</text>
+    <text class="row" x="4" y="110">execution_time_ms</text>
+  </g>
+
+  <!-- research_scores -->
+  <g transform="translate(240, 370)">
+    <rect class="table" width="190" height="120"/>
+    <rect class="header" width="190" height="20"/>
+    <text class="header-text" x="95" y="14" text-anchor="middle">research_scores</text>
+    <text class="pk" x="4" y="35">PK id</text>
+    <text class="fk" x="4" y="50">FK session_id</text>
+    <text class="row" x="4" y="65">overall_score</text>
+    <text class="row" x="4" y="80">citation_accuracy</text>
+    <text class="row" x="4" y="95">insight_depth</text>
+    <text class="row" x="4" y="110">model_balance</text>
+  </g>
+
+  <!-- analytics_events -->
+  <g transform="translate(470, 370)">
+    <rect class="table" width="190" height="105"/>
+    <rect class="header" width="190" height="20"/>
+    <text class="header-text" x="95" y="14" text-anchor="middle">analytics_events</text>
+    <text class="pk" x="4" y="35">PK id</text>
+    <text class="fk" x="4" y="50">FK user_id</text>
+    <text class="row" x="4" y="65">event_type</text>
+    <text class="row" x="4" y="80">event_data (JSONB)</text>
+    <text class="row" x="4" y="95">created_at</text>
+  </g>
+
+  <!-- auth.users reference -->
+  <g transform="translate(700, 370)">
+    <rect class="table" width="180" height="70"/>
+    <rect class="header" width="180" height="20"/>
+    <text class="header-text" x="90" y="14" text-anchor="middle">auth.users</text>
+    <text class="row" x="4" y="35">id (UUID)</text>
+    <text class="row" x="4" y="50">email</text>
+    <text class="row" x="4" y="65">created_at</text>
+  </g>
+
+  <!-- Arrows: relationships -->
+  <line class="arrow" x1="200" y1="80" x2="238" y2="80"/>
+  <line class="arrow" x1="430" y1="80" x2="468" y2="80"/>
+  <line class="arrow" x1="200" y1="250" x2="238" y2="250"/>
+  <line class="arrow" x1="430" y1="250" x2="468" y2="250"/>
+  <line class="arrow" x1="200" y1="420" x2="238" y2="420"/>
+</svg>
